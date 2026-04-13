@@ -1,5 +1,5 @@
 hello: hello.c
-	clang -std=c23 hello.c -o bin/hello
+	clang -std=c23 hello.c -o hello
 
 run: hello
-	./bin/hello > output.txt
+	./hello > output.txt
